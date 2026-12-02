@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Lapisan 1: Ikon Kartu Tiket & Antrian Layanan -->
+    <item android:drawable="@drawable/ic_antrian_layanan" />
+
+    <!-- Lapisan 2: Logo SMKN 1 Purwoasri disisipkan di bagian atas tiket -->
+    <item
+        android:drawable="@drawable/logo_sekolah"
+        android:width="24dp"
+        android:height="24dp"
+        android:gravity="top|center_horizontal"
+        android:top="26dp" />
+</layer-list>
