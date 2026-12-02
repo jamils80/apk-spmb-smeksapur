@@ -1,0 +1,28 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Latar Belakang Hijau Toska / Emerald Pelayanan -->
+    <path
+        android:fillColor="#0F766E"
+        android:pathData="M0,0h108v108h-108z" />
+    <!-- Kartu Tiket Antrian Putih -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M28,22h52c2.2,0 4,1.8 4,4v22c-2.8,0 -5,2.2 -5,5s2.2,5 5,5v24c0,2.2 -1.8,4 -4,4H28c-2.2,0 -4,-1.8 -4,-4V58c2.8,0 5,-2.2 5,-5s-2.2,-5 -5,-5V26C24,23.8 25.8,22 28,22z" />
+    <!-- Garis Potong Tiket (Perforasi) -->
+    <path
+        android:fillColor="#99F6E4"
+        android:pathData="M33,52h42v2H33z" />
+    <!-- Baris Ikon 3 Orang Mengantre di Bagian Bawah Tiket -->
+    <path
+        android:fillColor="#0D9488"
+        android:pathData="M42,61A3.5,3.5 0,1 1,38.5 64.5A3.5,3.5 0,0 1,42 61ZM36,74C36,70.8 38.7,69 42,69C45.3,69 48,70.8 48,74V77H36V74Z" />
+    <path
+        android:fillColor="#0F766E"
+        android:pathData="M54,59.5A3.8,3.8 0,1 1,50.2 63.3A3.8,3.8 0,0 1,54 59.5ZM47.5,74C47.5,70.5 50.4,68.5 54,68.5C57.6,68.5 60.5,70.5 60.5,74V77H47.5V74Z" />
+    <path
+        android:fillColor="#14B8A6"
+        android:pathData="M66,61A3.5,3.5 0,1 1,62.5 64.5A3.5,3.5 0,0 1,66 61ZM60,74C60,70.8 62.7,69 66,69C69.3,69 72,70.8 72,74V77H60V74Z" />
+</vector>
