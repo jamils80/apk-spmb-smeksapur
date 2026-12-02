@@ -1,0 +1,18 @@
+{
+  "name": "Antrian Layanan SPMB - SMKN 1 Purwoasri",
+  "short_name": "Antrian SPMB",
+  "start_url": "/spmb-smeksapur/",
+  "scope": "/spmb-smeksapur/",
+  "display": "standalone",
+  "background_color": "#0F766E",
+  "theme_color": "#0F766E",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://drive.google.com/uc?export=view&id=1KZZymSyz_c9hLLoV2Rcx5_VrabMre6Db",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
